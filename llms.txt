@@ -32,6 +32,12 @@
 
 - [法人口座・事業用口座の選び方](https://financial.hdnjapan.com/business-account/): ネット銀行4行と三菱UFJ銀行を、振込手数料の月の総額、デビットカード、会計連携の3軸で比較。
 
+## ニュース
+
+- [ニュース一覧](https://financial.hdnjapan.com/news/): 日本銀行・金融庁など国の機関の公表のうち、事業者の資金繰り・借入に効く動きを一次情報で裏付けして解説する記事の一覧。
+- [政策金利1.5％と借入金利の時間差](https://financial.hdnjapan.com/news/boj-rate-hike-202612/): 日銀の政策金利引き上げ（2026年12月18日決定、1.5％程度、12月21日適用）が事業者の借入に届くまでの時間差の構造と、変動・固定それぞれの契約書確認点。
+- [金融庁「スタートアップ向け融資の考え方」（案）](https://financial.hdnjapan.com/news/fsa-startup-lending/): 形式的に「その他要注意先」でも返済が見込めれば「正常先」と位置付ける考え方を示した金融庁の案（パブコメ締切2027年1月3日）の解説と、創業期事業者の実務への翻訳。
+
 ## 運営・方針
 
 - [運営者情報](https://financial.hdnjapan.com/about/): 運営会社は株式会社HDN、運営責任者は羽田野 剛士（代表取締役）。姉妹メディアは転職エージェント比較のCareerRadar（https://career.hdnjapan.com/）。
