@@ -1,0 +1,40 @@
+# FinancialRadar
+
+> FinancialRadarは、株式会社HDNが運営する「事業者のお金」専門の比較メディアです。中小企業・個人事業主・フリーランスに向けて、ファクタリング、法人カード、事業融資・ビジネスローン、法人口座・事業用口座を、各社・各機関の公式情報だけで比較します。掲載情報には公式サイトでの確認日を付け、公式に開示されていない項目は推測で埋めず「公式未開示」と表示します。運営責任者は金融業務の従事経験を持ち、日本政策金融公庫から事業融資を受けた借り手当事者です。個人の家計向け商品（一般向けクレジットカード、住宅ローン、カードローン）と給与ファクタリングは扱いません。
+
+## ファクタリング
+
+- [ファクタリング会社比較](https://financial.hdnjapan.com/factoring/): ファクタリング会社15社を、手数料（2社間・3社間）、最短入金、買取金額、必要書類、個人事業主可否、償還請求権、債権譲渡登記などの条件で公式情報のみで比較。
+- [ファクタリング 即日](https://financial.hdnjapan.com/factoring/same-day/): 最短入金の公式表記を時間軸で整理し、即日入金が成立する条件と申込タイミングを解説。
+- [ファクタリング 個人事業主](https://financial.hdnjapan.com/factoring/sole-proprietor/): 個人事業主が利用できる会社（15社中14社）と、少額・初回利用の進め方。
+- [ファクタリング やばい](https://financial.hdnjapan.com/factoring/is-it-safe/): ファクタリングの仕組みと貸金業との違い、悪質業者の見分け方。
+- [ファクタリング 審査で見られる項目](https://financial.hdnjapan.com/factoring/screening-criteria/): 審査で見られるのは主に売掛先の信用と債権の内容であることなど、融資の審査との違い。
+- [ファクタリング 必要書類](https://financial.hdnjapan.com/factoring/required-documents/): 会社ごとに異なる必要書類を、申込前に揃えるためのチェックリスト形式で整理。
+- [ファクタリング 手数料](https://financial.hdnjapan.com/factoring/fees/): 手数料の決まり方と相場、請求書100万円を例にした総コストの読み方。手数料は金利ではない前提で解説。
+- [ファクタリング 2社間 取引先に知られるか](https://financial.hdnjapan.com/factoring/two-party-confidentiality/): 2社間ファクタリングの利用が取引先に知られる経路（通知・登記など）を全て洗い出し。
+
+## 法人カード
+
+- [法人カード比較](https://financial.hdnjapan.com/business-card/): 法人カード・ビジネスカード14券種を、年会費、追加カード、ETC、会計連携、限度額の決まり方などで公式情報のみで比較。
+- [法人カード 開業1年未満](https://financial.hdnjapan.com/business-card/first-year/): 開業1年未満でも申し込めるカードと、必要書類・申込の段階表。
+- [個人事業主 クレジットカード おすすめ](https://financial.hdnjapan.com/business-card/sole-proprietor/): 個人事業主が事業用カードで支出を分ける意味と、個人事業主可の券種の始め方。
+- [法人カード 年会費無料](https://financial.hdnjapan.com/business-card/no-annual-fee/): 年会費無料カードと還元のある有料カードの損益分岐。無料でも総コストが最小とは限らない点を整理。
+- [法人カード freee／マネーフォワード連携](https://financial.hdnjapan.com/business-card/accounting-integration/): 会計ソフト連携の方式（API連携・自動取り込み等）とカードごとの違い。
+- [法人カード ETC 複数枚 無料](https://financial.hdnjapan.com/business-card/etc-cards/): ETCカードの発行枚数と単価から見た総コスト比較。
+- [ビジネスカード 追加カード 従業員](https://financial.hdnjapan.com/business-card/additional-cards/): 従業員用追加カードの枚数・限度設定と運用ルール。
+- [法人カード 請求書払い](https://financial.hdnjapan.com/business-card/invoice-payment/): 請求書のカード払いとファクタリングの使い分けを総コストで比較。
+
+## 事業融資・ビジネスローン
+
+- [事業融資・ビジネスローン比較](https://financial.hdnjapan.com/business-loan/): 日本政策金融公庫の主要制度と民間ビジネスローン10件を、金利・限度額・担保保証・融資までの時間で比較。金利は公庫の基準利率 年2.85〜5.45％を最下層とする3層構造。公庫は広告対象外で公式案内リンクのみ。
+
+## 法人口座・事業用口座
+
+- [法人口座・事業用口座の選び方](https://financial.hdnjapan.com/business-account/): ネット銀行4行と三菱UFJ銀行を、振込手数料の月の総額、デビットカード、会計連携の3軸で比較。
+
+## 運営・方針
+
+- [運営者情報](https://financial.hdnjapan.com/about/): 運営会社は株式会社HDN、運営責任者は羽田野 剛士（代表取締役）。姉妹メディアは転職エージェント比較のCareerRadar（https://career.hdnjapan.com/）。
+- [評価方法・ランキングの根拠](https://financial.hdnjapan.com/method/): 比較表の並び順と評価軸の公開。掲載順は広告報酬ではなく評価方法に基づく。
+- [情報源ポリシー](https://financial.hdnjapan.com/source-policy/): 掲載情報の出典確認、確認日の付け方、更新・訂正の進め方。
+- [ファクタリングに関する注意喚起](https://financial.hdnjapan.com/caution/): 給与ファクタリングを扱わない理由と、悪質業者に関する注意点。
