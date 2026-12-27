@@ -3,6 +3,7 @@
  *   ファクタリング: factoring-official-data-20261220.md
  *   法人カード   : businesscard-official-data-20261220.md
  *   事業融資     : businessloan-official-data-20261220.md（設問設計は businessloan-finder-design.md）
+ *   会計ソフト   : accounting-official-data-20261227.md（確認日 2026-12-27）
  * 属性値の約束：true/false は公式の明記がある場合のみ。公式で確認できない属性は null（＝公式未開示）。
  * null の候補は絞り込みで除外せず、「公式未開示のため要確認」のバッジを付けて残す。
  * ブランド等、一部属性は 2026-12-20 に各社公式サイトで再確認した値（報告書の対応表に明記）。
@@ -307,6 +308,74 @@ window.FINDER_DATA = {
         summary: "年0.8％〜14.0％（金利以外の手数料なし）／50万円〜1,000万円／申込から入金まで最短2営業日（公式）",
         tags: ["法人のみ・同行口座が条件", "無担保・無保証（公式）", "決算書不要"],
         attrs: { sole: false, limitMax: 1000, limitMin: 50, fast: true, gSole: null, gCorp: "none", sector: "private" } }
+    ]
+  },
+  accounting: {
+    unit: "件",
+    totalLabel: "会計ソフト・関連サービス",
+    questions: [
+      {
+        id: "entity", label: "事業形態は？",
+        options: [
+          { value: "corp", label: "法人", rule: { type: "any" } },
+          { value: "sole", label: "個人事業主", rule: { type: "notFalse", attr: "sole", attrLabel: "個人事業主の可否" } }
+        ]
+      },
+      {
+        id: "purpose", label: "いちばんの目的は？",
+        options: [
+          { value: "bookkeeping", label: "日々の記帳", rule: { type: "any" } },
+          { value: "tax", label: "確定申告・決算", rule: { type: "notFalse", attr: "taxReturn", attrLabel: "確定申告・決算対応" } },
+          { value: "invoice", label: "請求書作成", rule: { type: "notFalse", attr: "invoice", attrLabel: "請求書機能" } },
+          { value: "payroll", label: "給与まで一式", rule: { type: "notFalse", attr: "payroll", attrLabel: "給与計算・連携" } }
+        ]
+      },
+      {
+        id: "filing", label: "申告の種類は？",
+        options: [
+          { value: "blue", label: "青色申告", rule: { type: "notFalse", attr: "blue", attrLabel: "青色申告対応" } },
+          { value: "white", label: "白色申告", rule: { type: "notFalse", attr: "white", attrLabel: "白色申告対応" } },
+          { value: "corp", label: "法人申告", rule: { type: "notFalse", attr: "corpFiling", attrLabel: "法人申告対応" } },
+          { value: "unknown", label: "まだ分からない", rule: { type: "any" } }
+        ]
+      },
+      {
+        id: "autoimport", label: "明細の自動取込は必要？",
+        options: [
+          { value: "need", label: "必要", rule: { type: "notFalse", attr: "autoImport", attrLabel: "明細の自動取込" } },
+          { value: "either", label: "どちらでも", rule: { type: "any" } }
+        ]
+      }
+    ],
+    items: [
+      { id: "freee", name: "freee会計", badge: "f", color: "#0f4c81", url: "https://px.a8.net/svt/ejp?a8mat=4BJ0PL+9712O2+3SPO+9FDI8Y",
+        summary: "法人 年払い月額換算2,980円〜／個人 年払い11,760円〜（税抜）／請求書作成は全法人プランに含む",
+        tags: ["明細取得・自動仕訳", "請求書作成・管理（全法人プラン）", "給与はfreee人事労務と連携（スタンダード〜）"],
+        attrs: { sole: true, taxReturn: true, invoice: true, payroll: true, blue: null, white: null, corpFiling: true, autoImport: true } },
+      { id: "moneyforward", name: "マネーフォワード クラウド会計", badge: "M", color: "#2c5f8a", url: "https://px.a8.net/svt/ejp?a8mat=4BJ0PL+99ET36+3SPO+8RK61U",
+        summary: "法人 年払い月額2,480円〜／個人 年払い月額900円〜（税抜）／2027年6月に法人向け料金改定予定",
+        tags: ["請求書・給与が基本料金の対象範囲に含まれる", "銀行・クレジット明細の自動取込", "2027年6月に法人向け料金改定予定"],
+        attrs: { sole: true, taxReturn: true, invoice: true, payroll: true, blue: null, white: null, corpFiling: true, autoImport: true } },
+      { id: "yayoi-next", name: "弥生会計 Next", badge: "弥", color: "#1a2332", url: "https://www.yayoi-kk.co.jp/products/price/",
+        summary: "法人向け／年34,800円〜（税抜・直販価格、年額表示のみ）／プラン別の機能差は価格表では公式未開示",
+        tags: ["法人専用", "年額表示のみ（月契約額は公式未開示）"],
+        attrs: { sole: false, taxReturn: null, invoice: null, payroll: null, blue: null, white: null, corpFiling: true, autoImport: null } },
+      { id: "yayoi-blue", name: "やよいの青色申告 オンライン", badge: "青", color: "#3d5a76", url: "https://px.a8.net/svt/ejp?a8mat=4BJ0PL+9B73WI+35XE+5YJRM",
+        summary: "個人事業主・青色申告専用／年11,800円〜（税抜・直販価格）／プランの差は主にサポート範囲",
+        tags: ["青色申告専用", "個人事業主向け"],
+        attrs: { sole: true, taxReturn: true, invoice: null, payroll: null, blue: true, white: false, corpFiling: false, autoImport: null } },
+      { id: "yayoi-white", name: "やよいの白色申告 オンライン", badge: "白", color: "#5a6577", url: "https://www.yayoi-kk.co.jp/products/price/",
+        summary: "個人事業主・白色申告専用／フリープラン0円（永年）〜（税抜・直販価格）",
+        tags: ["白色申告専用", "フリープラン0円（永年）"],
+        attrs: { sole: true, taxReturn: true, invoice: null, payroll: null, blue: false, white: true, corpFiling: false, autoImport: null } },
+      { id: "misoca", name: "Misoca", badge: "ミ", color: "#48749c", url: "https://px.a8.net/svt/ejp?a8mat=4BJ0PL+9CDZ42+2ZJ4+5YJRM",
+        summary: "請求書作成サービス／無料プラン（月10通）〜年8,800円（税抜）／記帳・申告の機能はなく会計ソフトが別途必要",
+        tags: ["請求書作成に特化", "郵送代行1通210円", "有料プランは初年度無償キャンペーン中（2027年3月31日申込分まで）"],
+        attrs: { sole: true, taxReturn: false, invoice: true, payroll: null, blue: null, white: null, corpFiling: false, autoImport: null } },
+      { id: "taxnap", name: "タックスナップ", badge: "タ", color: "#274b6d", url: "https://taxnap.com/",
+        summary: "確定申告アプリ（個人専用）／無料プラン〜年11,760円（税抜・Web申込時）／法人は対象外",
+        tags: ["スマホで申告書の作成・提出まで完結", "スワイプ仕分け・AI科目判定", "請求書・給与の機能は公式未開示"],
+        attrs: { sole: true, taxReturn: true, invoice: null, payroll: null, blue: null, white: null, corpFiling: false, autoImport: null } }
     ]
   }
 };
